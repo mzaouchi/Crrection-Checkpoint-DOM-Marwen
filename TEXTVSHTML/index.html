@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulaire Nom et Prénom</title>
+
+</head>
+<body>
+  <h2>Entrez vos informations</h2>
+
+    <label for="nom">Nom :</label>
+    <input type="text" id="nom">
+    <br><br>
+    <label for="prenom">Prénom :</label>
+    <input type="text" id="prenom">
+    <br><br>
+    <button >Créer la div</button>
+ 
+
+  <div id="result"></div>
+
+  <script>
+    const button = document.querySelector("button");
+    const result = document.getElementById("result");
+
+    button.addEventListener("click", function() {
+  
+
+      const nom = document.getElementById("nom").value;
+      const prenom = document.getElementById("prenom").value;
+
+     
+      result.innerHTML +=
+        '<div class="card">' +
+          '<h1>' + nom + '</h1>' +
+          '<h2>' + prenom + '</h2>' +
+        '</div>';
+
+    console.log(result.innerHTML)
+    });
+  </script>
+</body>
+</html>

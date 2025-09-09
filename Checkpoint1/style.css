@@ -1,0 +1,12 @@
+img{
+    width: 200px;
+}
+
+#fruits{
+    display: flex;
+    justify-content: space-around;
+}
+
+.a7mer{
+    color: red;
+}
